@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "app1",
-    "slug": "app1",
+    "name": "supermarkt",
+    "slug": "supermarkt",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "app1",
+    "scheme": "supermarkt",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
